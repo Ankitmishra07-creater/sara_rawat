@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { FaHeart, FaBars } from "react-icons/fa";
 
 
-import img0 from "./sara.jpeg";
+import img0 from "./Sara.jpeg";
 import img1 from "./sara2.jpeg";
 import img2 from "./sara3.jpg";
 import img3 from "./sara7.jpg";
